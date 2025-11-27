@@ -1,0 +1,5 @@
+{
+  "name": "Gemigram",
+  "description": "A Telegram-styled chat application powered by Google Gemini 2.5 Flash, featuring real-time streaming, image attachments, and a responsive dark-themed interface.",
+  "requestFramePermissions": []
+}
